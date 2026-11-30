@@ -1,0 +1,190 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #f3f3f3;
+    color: #222;
+}
+
+/* Header */
+header {
+    background-color: #131921;
+    color: white;
+    padding: 20px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    color: #ff9900;
+    font-size: 30px;
+}
+
+header h1 span {
+    color: white;
+    font-size: 18px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 12px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ff9900;
+}
+
+/* Home */
+#home {
+    background-color: #232f3e;
+    color: white;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+#home h2 {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.logo {
+    width: 180px;
+    margin-top: 25px;
+    background: white;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+/* Company Image */
+.company {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.company h2 {
+    color: #232f3e;
+    margin-bottom: 20px;
+}
+
+.company-img {
+    width: 80%;
+    max-width: 650px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-bottom: 15px;
+}
+
+/* Common Sections */
+section {
+    padding: 45px 10%;
+    text-align: center;
+}
+
+section h2 {
+    color: #232f3e;
+    margin-bottom: 20px;
+    font-size: 28px;
+}
+
+section p {
+    line-height: 1.8;
+    font-size: 17px;
+}
+
+/* Address */
+#address {
+    background-color: white;
+}
+
+/* Submission Form */
+#contact {
+    background-color: #e9edf2;
+}
+
+form {
+    background: white;
+    max-width: 550px;
+    margin: auto;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px #bbb;
+    text-align: left;
+}
+
+label {
+    display: block;
+    margin: 15px 0 7px;
+    font-weight: bold;
+}
+
+input, textarea, select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #aaa;
+    border-radius: 5px;
+    font-size: 15px;
+}
+
+textarea {
+    height: 90px;
+    resize: vertical;
+}
+
+button {
+    background-color: #ff9900;
+    color: black;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    margin-top: 20px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background-color: #e68a00;
+}
+
+.reset {
+    background-color: #232f3e;
+    color: white;
+}
+
+/* Footer */
+footer {
+    background-color: #131921;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+    
+/* Mobile Responsive */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 7px;
+    }
+
+    .company-img {
+        width: 100%;
+    }
+
+    section {
+        padding: 35px 5%;
+    }
+}
